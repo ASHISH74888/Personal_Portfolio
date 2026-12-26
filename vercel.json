@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/talkio", "destination": "https://talkio-drab.vercel.app/talkio" },
+    { "source": "/talkio/:path*", "destination": "https://talkio-drab.vercel.app/talkio/:path*" }
+  ]
+}
